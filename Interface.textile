@@ -8,6 +8,6 @@ For other platforms, one may convert scores into a tab-delimited format. Input f
 <small><code><pre>
 id <tab> label <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM 
 </pre></code></small>
-Labels are interpreted as 1 for target PSMs, and -1 for decoy PSMs.
+Labels are interpreted as <code>1</code> for target PSMs, and <code>-1</code> for decoy PSMs.
 When the <code>--doc</code> option the first and second feature (third and fourth column) should contain the 
 retention time and difference between observed and calculated mass/charge. You may download example files for this format following this "link":http://noble.gs.washington.edu/proj/percolator/data/yeast-01.tab.gz
