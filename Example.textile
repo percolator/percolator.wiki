@@ -45,7 +45,7 @@ Calibrating statistics - calculating Posterior error probabilities (PEPs)
 Binned data into 500 bins for PEP calcuation
 Processing took 163.5 cpu seconds or 164 seconds wall time
 </code></pre>
-A couple of features in the output reference with brackets ([x])above:
+Here we have labeled couple of interesting features in the output, reference with brackets (<code>[x]</code>)above:
 
 # Here the number of PSMs over a _q_-value of 0.01 are estimated by cross-validation
 # The weight of XCorr is positive - indicative of a high xcorr gives a better hit - that is a good indication
