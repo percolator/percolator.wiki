@@ -5,7 +5,7 @@ h2. Building Percolator on linux or mac
 
 Download the latest release from the  "downloads":http://github.com/percolator/percolator/downloads named percolator_X_XX_src.tar.gz
 
-To unpack, build and install percolator, issue the command series
+To build and install percolator, issue the command series
 <pre><code>$ tar xvzf percolator_*_src.tar.gz
 $ cd percolator_*_src
 $ ./configure --program-prefix=~
