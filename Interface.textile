@@ -8,7 +8,7 @@ h2. Mascot
 
 For users of "Mascot":http://matrixscience.com, "Markus Brosch":http://www.sanger.ac.uk/Teams/Team17/team.shtml at Sanger institute have written a Mascot file parser for percolator, "mascot-percolator":http://www.sanger.ac.uk/Software/analysis/MascotPercolator/
 
-Percolator scheduled to be provided as a part of the "Mascot":http://matrixscience.com as of version 2.3.
+Percolator is provided as a part of "Mascot Server":http://matrixscience.com version 2.3.
 
 h2. Tab-delimited fileformat
 
