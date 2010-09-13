@@ -1,6 +1,7 @@
 Percolator and qvality are distributed under "Apache 2.0 license":http://www.apache.org/licenses/LICENSE-2.0 with the following boiler-plate meassage
 
 <blockquote>
+<pre>
    Copyright 2006-2009 Lukas Käll <lukas.kall@cbr.su.se>
 
    Licensed under the Apache License, Version 2.0 (the "License");
@@ -14,12 +15,12 @@ Percolator and qvality are distributed under "Apache 2.0 license":http://www.apa
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
-</blockquote>
+</pre></blockquote>
 
 The source code bundle includes a couple of other software packages as well: 
 
 * ArrayLibrary is Copyright (c) 2008-9 Oliver Serang, under MIT license with the following boiler plate:
-<blockquote>
+<blockquote><pre>
  Permission is hereby granted, free of charge, to any person
  obtaining a copy of this software and associated documentation
  files (the "Software"), to deal in the Software without
@@ -40,11 +41,11 @@ The source code bundle includes a couple of other software packages as well:
  WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
  FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
  OTHER DEALINGS IN THE SOFTWARE.
-</blockquote>
+</pre></blockquote>
 * MSToolkit is developed by Michael Hoopmann, University of Washington
-is provided under BSD license.
-* libSVM:http://www.csie.ntu.edu.tw/%7ecjlin/libsvm/ is distributed under the following license:
-<blockquote>
+is provided under BSD license. </br>
+* "libSVM":http://www.csie.ntu.edu.tw/%7ecjlin/libsvm/ is distributed under the following license:
+<blockquote><pre>
 Copyright (c) 2000-2008 Chih-Chung Chang and Chih-Jen Lin All rights reserved.
 
 Redistribution and use in source and binary forms, with or without
@@ -74,5 +75,5 @@ PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
 LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
 NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-</blockquote>
-* SVMlin:http://people.cs.uchicago.edu/~vikass/svmlin.html wich is copyright Vikass Sindhwani
+</pre></blockquote>
+* "SVMlin":http://people.cs.uchicago.edu/~vikass/svmlin.html wich is copyright Vikass Sindhwani
