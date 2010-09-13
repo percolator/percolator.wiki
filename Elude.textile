@@ -4,16 +4,18 @@ Elude is a package designed to predict peptide retention times in reversed-phase
 
 h2. Download and Install
 
-A beta version of Elude can be  downloaded from the "downloads":http://github.com/percolator/percolator/downloads section, as compiled executable for Win32, and source bundles for other systems.
+A beta version of Elude can be  downloaded from the downloads section at http://github.com/percolator/percolator/downloads, as compiled installation package for Ubuntu Linux, and source tree packages for other systems.
 
-When building Elude for Windows, it is sufficient to download and extract the files from ....  
-For other operating systems, the file elude_beta_src.tar.gz should be downloaded; Elude can then be built by issuing the following commands:
+In order to build Elude package, the file "elude_beta_src.tar.gz" should be downloaded. Afterwards Elude can be built by issuing the following commands:
 
 <pre><code>$ tar xvzf elude_beta_src.tar.gz
-$ 
-$ 
-$ 
-</code></pre>
+</code></pre> $ cd  
+</code></pre> $ ./build_me.sh
+</code></pre> $ cd /usr/local/bin
+From this folder you can start working with Elude, for example:
+</code></pre> $ 
+
+For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEBIAN package. After installation go to the folder '/usr/local/bin' in order to start working with Elude.
 
 h2. Documentation 
 
@@ -21,4 +23,4 @@ A brief user manual of Elude is available "here":http://www.pdc.kth.se/~lumi/doc
 
 h2. License 
 
-Elude's license is described "here":license
+Elude's license is available "here":license
