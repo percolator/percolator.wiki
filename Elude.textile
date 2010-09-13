@@ -23,23 +23,20 @@ Being in this folder you can start working with Elude, for example, by running t
 
 You should get the following console output:
 <pre>
-<code> Training hydrophobicity index...
+<code>Training hydrophobicity index...
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-
 Training the SVR model...
 Done.
-
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 Pearson Correlation = 0.945949
 Spearman Correlation = 0.955863
 95% window = 26.7357
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
-
 Saving SVR model to file model.txt
 Done. </code>
 </pre>
 
-For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEBIAN package. After installation go to the same folder '/usr/local/bin' in order to start working with Elude.
+For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEB package(percolator-v1_14b-linux-i386.deb). After installation go to the same folder '/usr/local/bin' in order to start working with Elude.
 
 h2. Documentation 
 
