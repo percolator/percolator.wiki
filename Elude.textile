@@ -1,0 +1,24 @@
+h2. Introduction
+
+Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor at hand or calibrate an existing model from a library.
+
+h2. Download and Install
+
+A beta version of Elude can be  downloaded at "downloads":http://github.com/percolator/percolator/downloads, as compiled executable for Win32, and source bundles for other systems.
+
+When building Elude for Windows, it is sufficient to download and extract the files from ....  
+For other operating systems, the file elude_beta_src.tar.gz should be downloaded; Elude can then be built by issuing the following commands:
+
+<pre><code>$ tar xvzf elude_beta_src.tar.gz
+$ 
+$ 
+$ 
+</code></pre>
+
+h2. Documentation 
+
+A brief user manual 
+
+h2. License 
+
+Elude's license is described "here":license
