@@ -14,4 +14,5 @@ The option for using these features is <code>-D</code> and a specification of wh
 		<tr>
 			<td> 8 </td>
 			<td> delta_retention_time*delta_mass_calibration </td></tr></table>
-If we are using retention time features we should specify a file containing the observed retention times using the <code>-2</code> option (otherwise scan numbers are used as proxies for retention time).  So if we want to use all features except for the iso electric point calculation feature (this is the recomended usage) we should specify <code>-D 14 -2 my.mzXML</code>.
+If we are using retention time features we should specify a file containing the observed retention times using the <code>-2</code> option (otherwise scan numbers are used as proxies for retention time).  So if we want to use all features except for the iso electric point calculation feature (this is the recomended usage) we should specify
+<code>$ percolator -D 14 -2 my.mzXML target.sqt decoy.sqt</code>.
