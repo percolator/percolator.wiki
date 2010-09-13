@@ -1,3 +1,12 @@
 This is the official webpage for the percolator project.
 
-I just try to get a link to [http://kaell.org/ My home page] from this page.
+The first step in analyzing an mass spectrometry assay is to match the harvested spectra against a target database using database search engines such as Sequest and Mascot, a process that renders list of peptide-spectrum matches. However, it is not trivial to assess the accuracy of these identifications.
+
+Percolator uses a semi-supervised machine learning to discriminate correct from incorrect peptide-spectrum matches, and calculates accurate statistics such as q-value (FDR) and posterior error probabilities.
+
+Percolator was firstly published in 
+<blockquote>
+"Lukas Käll":http://kaell.org/, Jesse Canterbury, Jason Weston, "William Stafford Noble":http://noble.gs.washington.edu and "Michael J. MacCoss":http://proteome.gs.washington.edu.<br/>
+Semi-supervised learning for peptide identification from shotgun proteomics datasets<br/>
+Nature Methods 4:923 - 925, November 2007 
+</blockquote>
