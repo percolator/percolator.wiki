@@ -1,0 +1,13 @@
+The main input format to percolator are "sqt-files":http://www.ncbi.nlm.nih.gov/pubmed/15317041
+
+For users of "Mascot":http://matrixscience.com Markus Brosch at Sanger institute have written a Mascot file parser for percolator, "mascot-percolator" :http://www.sanger.ac.uk/Software/analysis/MascotPercolator/
+
+Percolator scheduled to be provided as a part of the "Mascot":http://matrixscience.com as of version 2.3.
+
+For other platforms, one may convert scores into a tab-delimited format. Input files are given as a tab delimited format in the form of rows (one row per PSM):
+<code><pre>
+id <tab> label <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM 
+</pre></code>
+Labels are interpreted as 1 for target PSMs, and -1 for decoy PSMs.
+When the --doc option the first and second feature (third and fourth column) should contain the 
+retention time and difference between observed and calculated mass/charge. You may download example files for this format following this "link":http://noble.gs.washington.edu/proj/percolator/data/yeast-01.tab.gz
