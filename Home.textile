@@ -1,10 +1,10 @@
-This is the official webpage for the percolator project.
-
 The first step in analyzing an mass spectrometry assay is to match the harvested spectra against a target database using database search engines such as Sequest and "Mascot":http://www.matrixscience.com/, a process that renders list of peptide-spectrum matches. However, it is not trivial to assess the accuracy of these identifications.
 
 Percolator uses a semi-supervised machine learning to discriminate correct from incorrect peptide-spectrum matches, and calculates accurate statistics such as _q_-value (FDR) and posterior error probabilities.
 
 How to:
-* "download and install percolator":[[download-and-install]]
-* "run a test example":[[example]]
-* "cite percolator":[[publications]]
+* "download and install percolator":percolator/download-and-install
+* "run a test example":percolator/example
+* "cite percolator":percolator/publications
+
+Percolator's licences are descibed "here":percolatore/license
