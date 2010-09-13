@@ -17,7 +17,7 @@ $
 
 h2. Documentation 
 
-A brief user manual 
+A brief user manual of Elude is available "here":http://www.pdc.kth.se/~lumi/docs/elude_user_manual.pdf
 
 h2. License 
 
