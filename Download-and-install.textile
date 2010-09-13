@@ -1,4 +1,4 @@
-The latest releases of percolator can be found at among the "downloads":../downloads
+The latest releases of percolator can be found at among the "downloads":percolator/downloads
 
 Alternatively, the lastest snapshot of the development can be downloaded as  a 
 "tar-ball":http://github.com/percolator/percolator/tarball/master. Advanced users (and developers) may clone the project with "Git":http://git-scm.com by running:
