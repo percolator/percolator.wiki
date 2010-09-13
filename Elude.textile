@@ -15,7 +15,7 @@ $ ./build_me.sh
 $ cd /usr/local/bin </code>
 </pre>
 
-Being in this folder you can start working with Elude, for example, by running the command:
+Note that data and models folders are automatically copied to the /usr/local/bin during the installation. Being in this folder you can start working with Elude, for example, by running the command:
 <pre>
 <code>$ sudo elude -t data/train_data/train_2.txt -e data/train_data/test_2.txt
 -o predictions.txt -s model.txt -i in_source_fragments.txt -g retention_index.txt -u </code>
