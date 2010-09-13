@@ -1,6 +1,6 @@
 Percolator provides a possibility to use so called <i>description of correct</i> features, <i>i.e.</i> features for which desirable values are learnt from the previously identified target PSMs. The absolute value of the difference between desired value and observed value is the used as predictive features. Percolator currently implements the description of correct features retention time, calibration and iso-electric point.
 The option for using these features is <code>-D</code> and a specification of which features we would like to use - specified by a number given by adding up:
-	==<table>
+<table>
 		<tr>
 			<td> 1 </td>
 			<td> iso-electric point </td>
@@ -9,12 +9,14 @@ The option for using these features is <code>-D</code> and a specification of wh
 			<td> 2 </td>
 			<td> mass calibration </td>
 		</tr>
-	</table>==
-table{border:1px solid black}.
-|_. value |_. feature |
-| 1 |  |
-| 2 | mass calibration |
-| 4 | retention time |
-| 8 | retentiontime*mass calibration |
+		<tr>
+			<td> 4 </td>
+			<td> retention time </td>
+		</tr>
+		<tr>
+			<td> 8 </td>
+			<td> delta_retention_time*delta_mass_calibration </td>
+		</tr>
+</table>
 
 So if we want to use all features except for the iso electric point calculation (this is the recomended usage) we should specify <code>-D 14</code>.
