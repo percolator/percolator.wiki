@@ -1,0 +1,13 @@
+The latest releases of percolator can be found at among the "downloads":../downloads
+
+Alternatively, the lastest snapshot of the development can be downloaded as  a 
+"tar-ball":http://github.com/percolator/percolator/tarball/master. Advanced users may clone the project with "Git":http://git-scm.com by running:
+<pre><code>$ git clone git://github.com/percolator/percolator</code></pre>
+
+To unpack, build and install percolator, issue the command series
+<pre><code>$ tar xvzf percolator_src_*.tar.gz
+$ cd percolator
+$ ./configure
+$ make
+$ sudo make install
+</code></pre>
