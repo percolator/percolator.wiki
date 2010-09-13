@@ -5,7 +5,7 @@ Alternatively, the lastest snapshot of the development can be downloaded as  a
 <pre><code>$ git clone git://github.com/percolator/percolator</code></pre>
 
 To unpack, build and install percolator, issue the command series
-<pre><code>$ tar xvzf percolator_src_*.tar.gz
+<pre><code>$ tar xvzf percolator*.tar.gz
 $ cd percolator/src
 $ bash bootstrap
 $ ./configure
