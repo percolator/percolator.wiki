@@ -1,4 +1,21 @@
-The latest releases of percolator can be found at among the "downloads":http://github.com/percolator/percolator/downloads
+The latest releases of percolator can be found at among the "downloads":http://github.com/percolator/percolator/downloads.
+There you may find compiled executables for Win32, and source bundles for other systems.
+
+h2. Building Percolator on linux or mac
+
+Download the latest release from the  "downloads":http://github.com/percolator/percolator/downloads named percolator_X_XX_src.tar.gz
+
+To unpack, build and install percolator, issue the command series
+<pre><code>$ tar xvzf percolator_*_src.tar.gz
+$ cd percolator_*_src
+$ ./configure --program-prefix=~
+$ make
+$ make install
+</code></pre>
+Replace the <code>~</code> of the  <code> ./configure  --program-prefix=~</code> if you want to install the program elsewhere than in your home directory.
+
+
+h2. Building from the latest snapshot, or from the Git repository
 
 Alternatively, the lastest snapshot of the development can be downloaded as  a 
 "tar-ball":http://github.com/percolator/percolator/tarball/master. Advanced users (and developers) may clone the project with "Git":http://git-scm.com by running:
@@ -8,9 +25,9 @@ To unpack, build and install percolator, issue the command series
 <pre><code>$ tar xvzf percolator*.tar.gz
 $ cd percolator/src
 $ bash bootstrap
-$ ./configure
+$ mkdir debug; cd debug
+$ ../configure --enable-debug
 $ make
-$ sudo make install
 </code></pre>
 
 <script src="http://www.google-analytics.com/urchin.js" type="text/javascript">
