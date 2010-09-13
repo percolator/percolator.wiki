@@ -48,7 +48,7 @@ Processing took 163.5 cpu seconds or 164 seconds wall time
 Here we have labeled couple of interesting features in the output, reference with brackets (<code>[x]</code>)above:
 
 # Here the number of PSMs over a _q_-value of 0.01 are estimated by cross-validation
-# The weight of XCorr is positive ---indicative of a high xcorr gives a better hit -- that is a good indication
-# The weight of the absdM is negative -- indicative that large differences between observed and calculated mass gives a worse score -- that is good
+# The weight of XCorr is positive - indicative of a high xcorr gives a better hit - that is a good indication
+# The weight of the absdM is negative - indicative that large differences between observed and calculated mass gives a worse score - that is good
 # We estimate that 81.5% of the PSMs are incorrect matches
   
