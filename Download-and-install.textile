@@ -8,11 +8,9 @@ Download the latest release from the  "downloads":http://github.com/percolator/p
 To build and install percolator, issue the command series
 <pre><code>$ tar xvzf percolator_*_src.tar.gz
 $ cd percolator_*_src
-$ ./configure --program-prefix=~
+$ ./configure
 $ make
-$ make install
 </code></pre>
-Replace the <code>~</code> of the  <code> ./configure  --program-prefix=~</code> if you want to install the program elsewhere than in your home directory.
 
 
 h2. Building from the latest snapshot, or from the Git repository
