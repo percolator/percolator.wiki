@@ -1,6 +1,6 @@
 h2. Introduction
 
-Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor at hand or calibrate an existing model from a library.
+Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor for the conditions at hand or calibrate an existing model from a library.
 
 h2. Download and Install
 
