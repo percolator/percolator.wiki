@@ -7,7 +7,7 @@ How to:
 * "run a test example":example
 * "cite percolator":publications
 
-Percolator's license is described "here":percolator/license
+Percolator's license is described "here":license
 
 <script type="text/javascript">
 var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
