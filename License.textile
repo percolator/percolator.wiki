@@ -43,7 +43,7 @@ The source code bundle includes a couple of other software packages as well:
  OTHER DEALINGS IN THE SOFTWARE.
 </pre></blockquote>
 * MSToolkit is developed by Michael Hoopmann, University of Washington
-is provided under BSD license. </br>
+is provided under BSD license.</br>
 * "libSVM":http://www.csie.ntu.edu.tw/%7ecjlin/libsvm/ is distributed under the following license:
 <blockquote><pre>
 Copyright (c) 2000-2008 Chih-Chung Chang and Chih-Jen Lin All rights reserved.
