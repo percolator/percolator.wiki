@@ -45,8 +45,9 @@ Calibrating statistics - calculating Posterior error probabilities (PEPs)
 Binned data into 500 bins for PEP calcuation
 Processing took 163.5 cpu seconds or 164 seconds wall time
 </code></pre>
-fn1. Here the number of PSMs over a _q_-value of 0.01 are estimated by cross-validation
-fn2. The weight of XCorr is positive - indicative of a high xcorr gives a better hit - that is a good indication
-fn3. The weight of the absdM is negative - indicative that large differences between observed and calculated mass gives a worse score -that is good
-fn4. We estimate that 81.5% of the PSMs are incorrect matches
+A couple of features in the output:
+# Here the number of PSMs over a _q_-value of 0.01 are estimated by cross-validation
+# The weight of XCorr is positive - indicative of a high xcorr gives a better hit - that is a good indication
+# The weight of the absdM is negative - indicative that large differences between observed and calculated mass gives a worse score -that is good
+# We estimate that 81.5% of the PSMs are incorrect matches
   
