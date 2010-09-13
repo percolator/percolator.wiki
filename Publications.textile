@@ -12,7 +12,7 @@ Pecolator's _q_-value calculation method is described in
 Journal of Proteome Research, 7(1):29-34, January 2008 
 </blockquote>
 
-and percolator's posterior error probability calculation method is described under
+and percolator's posterior error probability calculation method is described in
 <blockquote>
 "Lukas Käll":http://kaell.org/, "John D. Storey":http://genomine.org and "William Stafford Noble":http://noble.gs.washington.edu<br/>
 "Nonparametric estimation of posterior error probabilities associated with peptides identified by tandem mass spectrometry":http://www.ncbi.nlm.nih.gov/pubmed/18689838<br/>
