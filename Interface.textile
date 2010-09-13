@@ -1,8 +1,14 @@
-The main input format to percolator are "sqt-files":http://www.ncbi.nlm.nih.gov/pubmed/15317041, the default output from _i.e._ "Crux":http://noble.gs.washington.edu/proj/crux
+h2. SQT-files
+
+The main input format to percolator are "sqt-files":http://www.ncbi.nlm.nih.gov/pubmed/15317041, the default output from _i.e._ "Crux":http://noble.gs.washington.edu/proj/crux. You may also convert "Bioworks":www.thermo.com/bioworks/ Sequest output files (.srf-files) to SQT Files using John Prince's tool srf2sqt which is found at "github":http://github.com/jtprince/ms-sequest 
+
+h2. Mascot
 
 For users of "Mascot":http://matrixscience.com, "Markus Brosch":http://www.sanger.ac.uk/Teams/Team17/team.shtml at Sanger institute have written a Mascot file parser for percolator, "mascot-percolator":http://www.sanger.ac.uk/Software/analysis/MascotPercolator/
 
 Percolator scheduled to be provided as a part of the "Mascot":http://matrixscience.com as of version 2.3.
+
+h2. Tab-delimited fileformat
 
 For other platforms, one may convert scores into a tab-delimited format. Input files are given as a tab delimited format in the form of rows (one row per PSM):
 <small><code><pre>
