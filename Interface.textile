@@ -1,6 +1,6 @@
 The main input format to percolator are "sqt-files":http://www.ncbi.nlm.nih.gov/pubmed/15317041
 
-For users of "Mascot":http://matrixscience.com Markus Brosch at Sanger institute have written a Mascot file parser for percolator, "mascot-percolator" :http://www.sanger.ac.uk/Software/analysis/MascotPercolator/
+For users of "Mascot":http://matrixscience.com "Markus Brosch":http://www.sanger.ac.uk/Teams/Team17/team.shtml at Sanger institute have written a Mascot file parser for percolator, "mascot-percolator":http://www.sanger.ac.uk/Software/analysis/MascotPercolator/
 
 Percolator scheduled to be provided as a part of the "Mascot":http://matrixscience.com as of version 2.3.
 
