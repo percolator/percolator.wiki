@@ -1,21 +1,44 @@
 h2. Introduction
 
-Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor for the conditions at hand or calibrate an existing model from a library.
+Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor for the conditions at hand or calibrate an existing model from a library. Elude is a part of Percolator software package and distributed with the later one.
 
 h2. Download and Install
 
 A beta version of Elude can be  downloaded from the downloads section at http://github.com/percolator/percolator/downloads, as compiled installation package for Ubuntu Linux, and source tree packages for other systems.
 
-In order to build Elude package, the file "elude_beta_src.tar.gz" should be downloaded. Afterwards Elude can be built by issuing the following commands:
+In order to build Elude package, the file "percolator-v1_14b-src.tar.gz" should be downloaded. Afterwards Elude can be built by issuing the following commands:
 
-<pre><code>$ tar xvzf elude_beta_src.tar.gz
-</code></pre> $ cd  
-</code></pre> $ ./build_me.sh
-</code></pre> $ cd /usr/local/bin
-From this folder you can start working with Elude, for example:
-</code></pre> $ 
+<pre><code>
+$ tar -xzf percolator-v1_14b-src.tar.gz
+$ cd  percolator-v1_14b-src
+$ ./build_me.sh
+$ cd /usr/local/bin
+</pre></code>
 
-For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEBIAN package. After installation go to the folder '/usr/local/bin' in order to start working with Elude.
+Being in this folder you can start working with Elude, for example, by running the command:
+<pre><code>
+$ sudo elude -t data/train_data/train_2.txt -e data/train_data/test_2.txt -o predictions.txt -s model.txt -i in_source_fragments.txt -g retention_index.txt -u
+</pre></code>
+
+You should get the following console output:
+<pre><code>
+Training hydrophobicity index...
+------------------------------
+
+Training the SVR model...
+Done.
+
+--------------------------------------
+Pearson Correlation = 0.945949
+Spearman Correlation = 0.955863
+95% window = 26.7357
+--------------------------------------
+
+Saving SVR model to file model.txt
+Done.
+</pre></code>
+
+For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEBIAN package. After installation go to the same folder '/usr/local/bin' in order to start working with Elude.
 
 h2. Documentation 
 
