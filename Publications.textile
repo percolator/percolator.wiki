@@ -15,6 +15,6 @@ Journal of Proteome Research, 7(1):29-34, January 2008
 and percolator's posterior error probability calculation method is described in
 <blockquote>
 "Lukas Käll":http://kaell.org/, "John D. Storey":http://genomine.org and "William Stafford Noble":http://noble.gs.washington.edu<br/>
-"Nonparametric estimation of posterior error probabilities associated with peptides identified by tandem mass spectrometry":http://www.ncbi.nlm.nih.gov/pubmed/18689838<br/>
+"Nonparametric estimation of posterior error probabilities associated with peptides identified<br/> by tandem mass spectrometry":http://www.ncbi.nlm.nih.gov/pubmed/18689838<br/>
 Bioinformatics, 24(16):i42-i48, August 2008
 </blockquote>
