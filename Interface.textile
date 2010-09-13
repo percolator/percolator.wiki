@@ -13,8 +13,7 @@ Percolator scheduled to be provided as a part of the "Mascot":http://matrixscien
 h2. Tab-delimited fileformat
 
 For other platforms, one may convert scores into a tab-delimited format. Input files are given as a tab delimited format in the form of rows (one row per PSM):
-<small><pre><code>
-id <tab> label <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM 
+<small><pre><code>id <tab> label <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM 
 </code></pre></small>
 Labels are interpreted as <code>1</code> for target PSMs, and <code>-1</code> for decoy PSMs.
 When the <code>--doc</code> option the first and second feature (third and fourth column) should contain the 
