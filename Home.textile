@@ -7,4 +7,4 @@ How to:
 * "run a test example":percolator/example
 * "cite percolator":percolator/publications
 
-Percolator's licences are descibed "here":percolatore/license
+Percolator's licences are descibed "here":percolator/license
