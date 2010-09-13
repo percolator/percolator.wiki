@@ -8,30 +8,36 @@ A beta version of Elude can be  downloaded from the downloads section at http://
 
 In order to build Elude package, the file "percolator-v1_14b-src.tar.gz" should be downloaded. Afterwards Elude can be built by issuing the following commands:
 
+<pre>
 <code>$ tar -xzf percolator-v1_14b-src.tar.gz
 $ cd  percolator-v1_14b-src
 $ ./build_me.sh
 $ cd /usr/local/bin </code>
+</pre>
 
 Being in this folder you can start working with Elude, for example, by running the command:
-<code>$ sudo elude -t data/train_data/train_2.txt -e data/train_data/test_2.txt -o predictions.txt
--s model.txt -i in_source_fragments.txt -g retention_index.txt -u </code>
+<pre>
+<code>$ sudo elude -t data/train_data/train_2.txt -e data/train_data/test_2.txt
+-o predictions.txt -s model.txt -i in_source_fragments.txt -g retention_index.txt -u </code>
+</pre>
 
 You should get the following console output:
+<pre>
 <code> Training hydrophobicity index...
-------------------------------
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 Training the SVR model...
 Done.
 
---------------------------------------
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 Pearson Correlation = 0.945949
 Spearman Correlation = 0.955863
 95% window = 26.7357
---------------------------------------
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 Saving SVR model to file model.txt
 Done. </code>
+</pre>
 
 For additional information about installation procedures please follow the instructions in INSTALL file in the root Elude source code directory. You can also install Elude using the provided DEBIAN package. After installation go to the same folder '/usr/local/bin' in order to start working with Elude.
 
