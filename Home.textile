@@ -7,5 +7,5 @@ How to:
 * "run a test example":wiki/example
 * "cite percolator":wiki/publications
 
-Percolator's license is described "here":license
+Percolator's license is described "here":wiki/license
 
