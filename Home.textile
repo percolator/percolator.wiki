@@ -4,8 +4,8 @@ Percolator uses a semi-supervised machine learning to discriminate correct from 
 
 How to:
 * "download and install percolator":wiki/download-and-install
-* "run a test example":example
-* "cite percolator":publications
+* "run a test example":wiki/example
+* "cite percolator":wiki/publications
 
 Percolator's license is described "here":license
 
