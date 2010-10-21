@@ -1,15 +1,14 @@
 A series of scripts that execute system tests are shipped with the source code; tu run them, "install":http://github.com/percolator/percolator/wiki/download-and-install Percolator and download the latest tar-ball from "downloads":http://github.com/percolator/percolator/downloads. Issue the following commands (a python 2.6 interpreter must be available):
-<pre><code>
-  $ tar -zxvf percolator-v[X].tar.gz
+<pre><code>  $ tar -zxvf percolator-v[X].tar.gz
   $ cd percolator-v[X]
   $ python ./data/tests/System_test_[T]
 </code></pre>
+For any test T in the tests subdirectory (some require Sqt2pin to succeed).
 
 Once you have downloaded and extracted the contents of the Percolator tar-ball as explained above, you can also run Percolator manually on the data contained in the data/percolator_test/*.
 
 The data sets used in percolators original publication are all available from the Noble lab "web site":http://noble.gs.washington.edu/proj/percolator/. To test Percolator on those, run the command sequence:
-<pre><code>
-$ mkdir test; cd test
+<pre><code>$ mkdir test; cd test
 $ wget -q http://noble.gs.washington.edu/proj/percolator/data/yeast-01.sqt.tar.gz
 $ tar xvzf yeast-01.sqt.tar.gz
 $ sqt2pin -o pin.xml yeast-01.sqt yeast-01.shuffled.sqt
