@@ -1,6 +1,6 @@
 A series of scripts that execute system tests are shipped with the source code; tu run them, "install":http://github.com/percolator/percolator/wiki/download-and-install Percolator and download the latest tar-ball from "downloads":http://github.com/percolator/percolator/downloads. Issue the following commands (a python 2.6 interpreter must be available):
-<pre><code>  $ tar -zxvf percolator-v[X].tar.gz
-  $ cd percolator-v[X]
+<pre><code>  $ tar -zxvf percolator[_converters]-v[X]-linux-[ARCH].tar.gz
+  $ cd percolator[_converters]-v[X]-linux-[ARCH]
   $ python ./data/tests/System_test_[T]
 </code></pre>
 For any test T in the tests subdirectory (some require Sqt2pin to succeed).
