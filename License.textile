@@ -19,7 +19,7 @@ following boiler-plate meassage:
 
 The source code bundle includes a couple of other software packages as well:
 
-*ArrayLibrary is written by Oliver Serang in Department of Genome Science at
+* ArrayLibrary is written by Oliver Serang in Department of Genome Science at
 the University of Washington, Copyright © 2008-9 Oliver Serang, under MIT 
 license:
 
@@ -45,7 +45,7 @@ license:
       OTHER DEALINGS IN THE SOFTWARE.
 </pre></blockquote>
 
-*libSVM by Chih-Chung Chang and Chih-Jen Lin:
+* libSVM by Chih-Chung Chang and Chih-Jen Lin:
 
 <blockquote>
 <pre>
@@ -75,5 +75,5 @@ license:
       SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 </pre></blockquote>
 
-*MSToolkit written by Michael Hoopman, University of Washington, provided
+* MSToolkit written by Michael Hoopman, University of Washington, provided
 under BSD license.
