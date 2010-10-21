@@ -39,7 +39,7 @@ Iteration 8 : After the iteration step, 11741 target PSMs with q<0.01 were estim
 Iteration 9 : After the iteration step, 11742 target PSMs with q<0.01 were estimated by cross validation
 Iteration 10 : After the iteration step, 11747 target PSMs with q<0.01 were estimated by cross validation
 Obtained weights (only showing weights of first cross validation set)
-# first line contains normalized weights, second line the raw weights
+first line contains normalized weights, second line the raw weights
 lnrSp	deltLCn	deltCn	Xcorr	Sp	IonFrac	Mass	PepLen	Charge1	Charge2	Charge3	enzN	enzC	enzInt	lnNumSP	dM	absdM	m0
 -0.454	0.094	0.586	0.554	-0.044	-0.0211	0.757	-0.647	0.138	0.0316	-0.0599	1.19	1.22	-1.7	-0.0401	0.246	-0.222	-6.23
 -0.244	0.562	6.71	0.921	-0.000166	-0.13	0.00125	-0.118	1.35	0.0632	-0.12	3.01	2.79	-1.27	-1.29	0.382	-0.601	7.92
