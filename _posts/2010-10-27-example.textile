@@ -64,4 +64,4 @@ Here we have labelled a couple of interesting features in the output, referenced
 [ 1 ]  Here the number of PSMs over a _q_-value of 0.01 are estimated by cross-validation
 [ 2 ]  The weight of XCorr is positive - indicative of a high xcorr gives a better hit - that is a good indication
 [ 3 ]  The weight of the absdM is negative - indicative that large differences between observed and calculated mass gives a worse score - that is good
-[ 4 ]  We estimate that 81.3% of the PSMs are incorrect matches
+[ 4 ]  We estimate that 81.5% of the PSMs are incorrect matches
