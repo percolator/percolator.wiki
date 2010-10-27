@@ -1,9 +1,3 @@
----
-layout: default
-title: Interface
-categories: all
-terminal_pres: true
----
 h2. SQT-files
 
 The main input format to percolator are "sqt-files":http://www.ncbi.nlm.nih.gov/pubmed/15317041, the default output from _i.e._ "Crux":http://noble.gs.washington.edu/proj/crux. You may also convert "Bioworks":http://www.thermo.com/bioworks/ Sequest output files (.srf-files) to SQT Files using John Prince's tool srf2sqt which is found at "github":http://github.com/jtprince/ms-sequest alternatively if "gem":http://rubygems.org/ is installed you may just get the method using the command

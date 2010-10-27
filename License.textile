@@ -1,10 +1,3 @@
----
-layout: default
-title: Licenses
-categories: all
-terminal_pres: true
----
-
 Percolator, qvality and Elude are distributed under Apache 2.0 license with the
 following boiler-plate meassage:
 
