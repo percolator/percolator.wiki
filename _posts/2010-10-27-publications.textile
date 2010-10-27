@@ -1,3 +1,9 @@
+---
+layout: default
+title: Publications
+categories: all
+terminal_pres: true
+---
 Percolator was firstly published in 
 <blockquote>
 "Lukas Käll":http://kaell.org/, Jesse Canterbury, Jason Weston, "William Stafford Noble":http://noble.gs.washington.edu and "Michael J. MacCoss":http://proteome.gs.washington.edu.<br/>

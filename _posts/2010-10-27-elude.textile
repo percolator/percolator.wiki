@@ -1,3 +1,9 @@
+---
+layout: default
+title: Elude
+categories: all
+terminal_pres: true
+---
 h2. Introduction
 
 Elude is a package designed to predict peptide retention times in reversed-phase liquid chromatography. Depending on the amount of training peptides available, Elude can be used to train a new predictor for the conditions at hand or calibrate an existing model from a library. Elude is part of the Percolator software package and distributed with the later one.
