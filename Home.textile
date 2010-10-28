@@ -1,2 +1,2 @@
-Percolator's documentation have been moved "here":http://percolator.com
+Percolator's documentation have been moved "here":http://per-colator.com
 
