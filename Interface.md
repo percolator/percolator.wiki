@@ -18,9 +18,9 @@ After a successful termination, tab-delimited will contain a valid Tab-delimited
 
 ## PIN and POUT file formats
 
-Since version 1.15, Percolator has its own input format called PIN (for Percolator-IN). PIN files are XML files whose structure is defined by the schema percolator_in.xml, (currently at its 1.3 version).
+Since version 1.15, Percolator has its own input format called PIN (for Percolator-IN). PIN files are XML files whose structure is defined by the schema [percolator_in.xml](https://github.com/percolator/percolator/blob/master/src/xml/percolator_in.xsd).
 
-Similarly, Percolator’s output (called PUT for Percolator-OUT) is defined by the schema percolator_out.xml, (also at its 1.4 version).
+Similarly, Percolator’s output (called PUT for Percolator-OUT) is defined by the schema [percolator_out.xml](https://github.com/percolator/percolator/blob/master/src/xml/percolator_out.xsd).
 
 Supposing pin.xml is a valid XML file in PIN format, Percolator can be run using the following options:  
 `$ percolator [options] -E pin.xml -X output.xml`
