@@ -1,6 +1,6 @@
 A series of scripts that execute system tests are shipped with the source code. 
 
-The data sets used in Percolator’s original publication are all available from the Noble lab web site. To test Percolator on those, run the command sequence:
+The [data sets](http://noble.gs.washington.edu/proj/percolator/) used in Percolator’s original publication are all available from the Noble lab web site. To test Percolator on those, run the command sequence:
 ~~~~~~
 
   $ mkdir test; cd test
