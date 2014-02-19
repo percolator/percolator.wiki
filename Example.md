@@ -1,4 +1,4 @@
-A series of scripts that execute system tests are shipped with the source code. To learn more, refer to the section “TEST PERCOLATOR” in the README file shipped with the source code.
+A series of scripts that execute system tests are shipped with the source code. 
 
 The data sets used in Percolator’s original publication are all available from the Noble lab web site. To test Percolator on those, run the command sequence:
 ~~~~~~
@@ -48,8 +48,8 @@ The data sets used in Percolator’s original publication are all available from
 
 ~~~~~~
 
-Here we have labelled a couple of interesting features in the output, referenced with superscripts above:
-[ 1 ] Here the number of PSMs over a q-value of 0.01 are estimated by cross-validation
-[ 2 ] The weight of XCorr is positive – indicative of a high xcorr gives a better hit – that is a good indication
-[ 3 ] The weight of the absdM is negative – indicative that large differences between observed and calculated mass gives a worse score – that is good
-[ 4 ] We estimate that 81.3% of the PSMs are incorrect matches
+Here we have labelled a couple of interesting features in the output, referenced with superscripts above:  
+[1] Here the number of PSMs over a q-value of 0.01 are estimated by cross-validation  
+[2] The weight of XCorr is positive – indicative of a high xcorr gives a better hit – that is a good indication  
+[3] The weight of the absdM is negative – indicative that large differences between observed and calculated mass gives a worse score – that is good  
+[4] We estimate that 81.3% of the PSMs are incorrect matches  
