@@ -1,7 +1,7 @@
 Percolator was firstly published in 
 
 Lukas Käll, Jesse Canterbury, Jason Weston, William Stafford Noble and Michael J. MacCoss.
-Semi-supervised learning for peptide identification from shotgun proteomics datasets
+[Semi-supervised learning for peptide identification from shotgun proteomics datasets](http://www.nature.com/nmeth/journal/v4/n11/abs/nmeth1113.html)
 Nature Methods 4:923 – 925, November 2007
 
 Pecolator’s q-value calculation method is described in
