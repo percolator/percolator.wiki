@@ -4,9 +4,9 @@ Percolator accepts input in a simple Tab-delimited format where each row contain
 
 `id <tab> label <tab> scannumber <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM`
 
-label is a flag set to 1 for target PSMs, and -1 for decoys, and scan number should be an integer value. If Percolator is run with --doc option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
+label is a flag set to `1` for target PSMs, and `-1` for decoys, and scan number should be an integer value. If Percolator is run with `--doc` option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
 
-To run Percolator on a Tab-delimited input, use the following optins:  
+To run Percolator on a Tab-delimited input, use the following options:  
 `$ percolator -j tab-delimited -X output.xml`
 
 where tab-delimited is a valid Tab-delimited file.
@@ -16,6 +16,8 @@ Supposing pin.xml is a valid XML file in PIN format, it is possible to use Perco
 
 After a successful termination, tab-delimited will contain a valid Tab-delimited file that can be fed to Percolator through the -j described above; the file will be overwritten, or created if not already existing.
 
+## Converters
+The percolator-converters package contain a set of converters from the output format of [sequest/crux](http://noble.gs.washington.edu/proj/crux/), [x!tandem](http://www.thegpm.org/tandem/) and [ms-gf+](http://proteomics.ucsd.edu/Software/MSGFPlus.html) format to tab delimited-file format
 ## PIN and POUT file formats
 
 Since version 1.15, Percolator has its own input format called PIN (for Percolator-IN). PIN files are XML files whose structure is defined by the schema [percolator_in.xml](https://github.com/percolator/percolator/blob/master/src/xml/percolator_in.xsd).
