@@ -6,7 +6,7 @@ Percolator uses a semi-supervised machine learning to discriminate correct from 
 
 How to:
 
-download and install percolator
+[download and install percolator](Download-and-Install)
 run a test example
 cite percolator
 Percolator’s license is described here
