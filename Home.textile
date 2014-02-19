@@ -5,10 +5,9 @@ The first step in analyzing an mass spectrometry assay is to match the harvested
 Percolator uses a semi-supervised machine learning to discriminate correct from incorrect peptide-spectrum matches, and calculates accurate statistics such as q-value (FDR) and posterior error probabilities.
 
 How to:
-
-[download and install percolator](../Download-and-Install)
+"download and install percolator":Download-and-Install
 run a test example
-cite percolator
+"cite percolator":Publications
 Percolator’s license is described here
 
 We keep an e-mail list percolator-user@googlegroups.com where new releases are announced
