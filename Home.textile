@@ -12,5 +12,4 @@ Here you can read about Percolator’s:
 "license":Licenses
 "input formats":Interface
 
-We keep an e-mail list percolator-user@googlegroups.com where new releases are announced
 
