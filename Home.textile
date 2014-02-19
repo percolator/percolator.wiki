@@ -8,7 +8,9 @@ How to:
 "download and install percolator":Download-and-Install
 "run a test example":Example
 "cite percolator":Publications
-Percolator’s license is described "here":Licenses
+Here you can read about Percolator’s:
+"license":Licenses
+"input formats":Input-formats
 
 We keep an e-mail list percolator-user@googlegroups.com where new releases are announced
 
