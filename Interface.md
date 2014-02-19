@@ -10,6 +10,8 @@ id <tab> label <tab> scannum <tab> feature1 <tab> ... <tab> featureN <tab> pepti
 
 label is a flag set to `1` for target PSMs, and `-1` for [decoys](Decoys), and scannum should be an integer value. If Percolator is run with `--doc` option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
 
+These lines should be preceded by one line specifying the names of the individual features separated by tabs, and optionally a Default scoring vector which should contain the String "DefaultVector" in its id (first) column. 
+
 To run Percolator on a Tab-delimited input, use the following options:  
 ~~~~~
 
