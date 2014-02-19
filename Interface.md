@@ -4,7 +4,7 @@ Percolator accepts input in a simple Tab-delimited format where each row contain
 
 `id <tab> label <tab> scannumber <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM`
 
-label is a flag set to `1` for target PSMs, and `-1` for decoys, and scan number should be an integer value. If Percolator is run with `--doc` option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
+label is a flag set to `1` for target PSMs, and `-1` for [decoys](Decoys), and scan number should be an integer value. If Percolator is run with `--doc` option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
 
 To run Percolator on a Tab-delimited input, use the following options:  
 `$ percolator -j tab-delimited -X output.xml`
