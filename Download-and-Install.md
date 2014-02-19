@@ -1,0 +1,3 @@
+The latest releases of Percolator can be found at among the [downloads](http://sourceforge.net/projects/percolator/). There you may find package for Linux and compiled executables for Win32. [Source bundles](https://github.com/percolator/percolator/releases) are available to build Percolator from scratch if you are running a different system or if you do not have superuser privileges.
+
+For instructions on installing and building Percolator on your machine, please refer to the [README](https://github.com/percolator/percolator/blob/master/ReadMe.txt) file shipped with the source code.
