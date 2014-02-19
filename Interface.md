@@ -1,4 +1,4 @@
-# Tab-delimited file format
+## Tab-delimited file format
 
 Percolator accepts input in a simple Tab-delimited format where each row contains a per PSM:
 
@@ -15,3 +15,14 @@ Supposing pin.xml is a valid XML file in PIN format, it is possible to use Perco
 `$ percolator -E pin.xml -J tab-delimited`
 
 After a successful termination, tab-delimited will contain a valid Tab-delimited file that can be fed to Percolator through the -j described above; the file will be overwritten, or created if not already existing.
+
+## PIN and POUT file formats
+
+Since version 1.15, Percolator has its own input format called PIN (for Percolator-IN). PIN files are XML files whose structure is defined by the schema percolator_in.xml, (currently at its 1.3 version).
+
+Similarly, Percolator’s output (called PUT for Percolator-OUT) is defined by the schema percolator_out.xml, (also at its 1.4 version).
+
+Supposing pin.xml is a valid XML file in PIN format, Percolator can be run using the following options:  
+`$ percolator [options] -E pin.xml -X output.xml`
+
+After a successful termination, output.xml will contain Percolator’s output formatted in POUT format; the file will be overwritten, or created if not already existing.
