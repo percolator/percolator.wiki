@@ -6,8 +6,8 @@ The [data sets](http://noble.gs.washington.edu/proj/percolator/) used in Percola
   $ mkdir test; cd test
   $ wget -q http://noble.gs.washington.edu/proj/percolator/data/yeast-01.sqt.tar.gz
   $ tar xvzf yeast-01.sqt.tar.gz
-  $ sqt2pin -o pin.xml yeast-01.sqt yeast-01.shuffled.sqt
-  $ percolator -X pout.xml pin.xml > yeast-01.psms
+  $ sqt2pin -o pin.tab yeast-01.sqt yeast-01.shuffled.sqt
+  $ percolator -X pout.xml pin.tab > yeast-01.psms
   Percolator version 1.15, Build Date Oct 21 2010 10:43:31
   Copyright (c) 2006-9 University of Washington. All rights reserved.
   Written by Lukas Käll (lukall@u.washington.edu) in the
