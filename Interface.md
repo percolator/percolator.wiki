@@ -14,7 +14,7 @@ These lines should be preceded by one line specifying the names of the individua
 
 ~~~~~
 
-PSMId <tab> Label <tab> Scannum <tab> feature1name <tab> ... <tab> featureNname <tab> Peptide <tab> Proteins
+PSMId <tab> Label <tab> scannr <tab> feature1name <tab> ... <tab> featureNname <tab> Peptide <tab> Proteins
 DefaultDirection <tab> - <tab> - <tab> feature1weight <tab> ... <tab> featureNweight [optional]
 
 ~~~~~
