@@ -4,7 +4,7 @@ Percolator accepts input in a simple Tab-delimited format where each row contain
 
 ~~~~~
 
-id <tab> label <tab> scannum <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM
+id <tab> label <tab> scannr <tab> feature1 <tab> ... <tab> featureN <tab> peptide <tab> proteinId1 <tab> .. <tab> proteinIdM
 
 ~~~~~
 
