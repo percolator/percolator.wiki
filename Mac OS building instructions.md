@@ -16,8 +16,13 @@ The instructions have been tested on a clean install of Mac OS 10.10 (Yosemite).
   ```
   port version
   ```
-6. Download CMake from here: http://www.cmake.org/download/ and copy the CMake application to your Applications folder (they provide a shortcut in the package for your convenience!).
-7. Install PackageMaker by going to https://developer.apple.com/downloads/index.action and search for `packagemaker`. The first hit should be `Auxiliary Tools for Xcode - Late July 2012`. Install this package.
+6. Download CMake from here: http://www.cmake.org/download/ and copy the CMake application to your `/Applications/` folder (they provide a shortcut in the package for your convenience!).
+7. We need the command line interface of CMake, therefore first run:
+  ```
+  sudo /Applications/CMake.app/Contents/MacOS/CMake
+  ```
+  This will open the GUI for CMake, now in the menu bar go to `Tools -> Install For Command Line Use`
+8. Install PackageMaker by going to https://developer.apple.com/downloads/index.action and search for `packagemaker`. The first hit should be `Auxiliary Tools for Xcode - Late July 2012`, download this package. To install, double click on the dmg image and copy the PackageMaker app to your `/Applications/` folder.
  
 This concludes the dependency installation, now for the actual percolator building:
 
@@ -30,3 +35,4 @@ This concludes the dependency installation, now for the actual percolator buildi
   ```
   ./osx_build.sh
   ```
+4. After building, you will find the percolator dmg images in `$HOME/release`. You can install these packages by double clicking the dmg image and running the `*.pkg` file, which will launch the installer.
