@@ -1,0 +1,27 @@
+This guide contains instructions to build percolator from source on Mac OS. If you only need to run percolator without customisations, download the binaries instead.
+
+The instructions have been tested on a clean install of Mac OS 10.10 (Yosemite). Feel free to skip any steps asking you to install software you already installed, but note that your software could need an update.
+
+1. Open a terminal
+2. Install Xcode from the App store and accept the Xcode license by executing the following command in the terminal and following the instructions:<br />
+  ```
+  sudo xcodebuild -license
+  ```
+3. Install Xcode Command Line tools by executing the following command in the terminal:<br />
+  ```
+  xcode-select --install
+  ```
+4. Install MacPorts by downloading the appropriate package here: https://www.macports.org/install.php
+5. Close and reopen the terminal and verify that MacPorts is working by executing:<br />
+  ```
+  port version
+  ```
+6. Download CMake from here: http://www.cmake.org/download/ and copy the CMake application to your Applications folder (they provide a shortcut in the package for your convenience!).
+7. Clone the git repository. _Note: On Maverick (10.9) or higher you will be prompted to install git if you have not already done so; if you have an older version of Mac OS look for instructions here: http://git-scm.com/book/en/v2/Getting-Started-Installing-Git_:<br />
+  ```
+  git clone https://github.com/percolator/percolator.git
+  ```
+8. Navigate in the terminal to the folder `percolator/admin/builders` and execute the build script:<br />
+  ```
+  ./osx_build.sh
+  ```
