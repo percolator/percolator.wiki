@@ -22,7 +22,7 @@ The instructions have been tested on a clean install of Mac OS 10.10 (Yosemite).
   ```
   git clone https://github.com/percolator/percolator.git
   ```
-9. Navigate in the terminal to the folder `percolator/admin/builders` and execute the build script:<br />
+9. Navigate in the terminal to the folder `percolator/admin/builders` and execute the build script. _Note: this might take a while if you do not have boost installed yet_:<br />
   ```
   ./osx_build.sh
   ```
