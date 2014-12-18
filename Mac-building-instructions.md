@@ -17,11 +17,12 @@ The instructions have been tested on a clean install of Mac OS 10.10 (Yosemite).
   port version
   ```
 6. Download CMake from here: http://www.cmake.org/download/ and copy the CMake application to your Applications folder (they provide a shortcut in the package for your convenience!).
-7. Clone the git repository. _Note: On Maverick (10.9) or higher you will be prompted to install git if you have not already done so; if you have an older version of Mac OS look for instructions here: http://git-scm.com/book/en/v2/Getting-Started-Installing-Git_:<br />
+7. Navigate to the folder where you want to build percolator
+8. Clone the git repository. _Note: On Maverick (10.9) or higher you will be prompted to install git if you have not already done so; if you have an older version of Mac OS look for instructions here: http://git-scm.com/book/en/v2/Getting-Started-Installing-Git_:<br />
   ```
   git clone https://github.com/percolator/percolator.git
   ```
-8. Navigate in the terminal to the folder `percolator/admin/builders` and execute the build script:<br />
+9. Navigate in the terminal to the folder `percolator/admin/builders` and execute the build script:<br />
   ```
   ./osx_build.sh
   ```
