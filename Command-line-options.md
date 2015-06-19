@@ -136,7 +136,7 @@ Replace the target-decoy competition with the method qvality to assign q-values 
 
 Skip validation of input file against xml schema.
 
-## Protein inference using Fido options
+## Fido (protein inference) options
 
 `-A`; `--protein`
 
@@ -161,6 +161,8 @@ Estimate empirical p-values and q-values using target-decoy analysis.
 `-P <value>`; `--fido-pattern <value>`
 
 Define the text pattern to identify decoy proteins in the database. Default = "random".
+
+### Fido speed-up options
 
 `-d <value>`; `--fido-gridsearch-depth <value>`
 
