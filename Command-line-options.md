@@ -54,6 +54,14 @@ Output tab delimited results for decoy peptides into a file (will be ignored if 
 
 Output tab delimited results for decoy PSMs into a file
 
+`-l <filename>`; `--results-proteins <filename>`
+
+Output tab delimited results of proteins to a file instead of stdout (Only valid if option -A is active)
+
+`-L <filename>`; `--decoy-results-proteins <filename>`
+
+Output tab delimited results for decoy proteins into a file (Only valid if option -A is active)
+
 ## SVM training options
 
 `-p <value>`; `--Cpos <value>`
@@ -134,65 +142,42 @@ Skip validation of input file against xml schema.
 
 Use the Fido algorithm to infer protein probabilities.
 
- -a <value>
- --fido-alpha <value>                     Set Fido's probability with which a 
-                                          present protein emits an associated 
-                                          peptide.        Set by grid search if 
-                                          not specified.
- -b <value>
- --fido-beta <value>                      Set Fido's probability of creation of 
-                                          a peptide from noise. Set by grid 
-                                          search if not specified
- -G <value>
- --fido-gamma <value>                     Set Fido's prior probability that a 
-                                          protein is present in the sample. Set 
-                                          by grid search if not specified
- -q
- --fido-empirical-protein-q               Estimate empirical p-values and 
-                                          q-values using target-decoy analysis.
- -P <value>
- --fido-pattern <value>                   Define the text pattern to identify 
-                                          decoy proteins in the database. 
-                                          Default = "random".
- -d <value>
- --fido-gridsearch-depth <value>          Setting the gridsearch-depth to 0 
-                                          (fastest), 1 or 2 (slowest) controls 
-                                          how much computational time is 
-                                          required for the estimation of alpha, 
-                                          beta and gamma parameters for Fido. 
-                                          Default = 0.
- -T <value>
- --fido-fast-gridsearch <value>           Apply the specified threshold to PSM, 
-                                          peptide and protein probabilities to 
-                                          obtain a faster estimate of the alpha, 
-                                          beta and gamma parameters. Default = 
-                                          0; Recommended when set = 0.2.
- -C
- --fido-no-split-large-components         Do not approximate the posterior 
-                                          distribution by allowing large graph 
-                                          components to be split into subgraphs. 
-                                          The splitting is done by duplicating 
-                                          peptides with low probabilities. 
-                                          Splitting continues until the number 
-                                          of possible configurations of each 
-                                          subgraph is below 2^18.
- -E
- --fido-protein-truncation-threshold      To speed up inference, proteins for 
-                                          which none of the associated peptides 
-                                          has a probability exceeding the 
-                                          specified threshold will be assigned 
-                                          probability = 0. Default = 0.01.
- -H <value>
- --fido-gridsearch-mse-threshold <value>  Q-value threshold that will be used in 
-                                          the computation of the MSE and ROC AUC 
-                                          score in the grid search. Recommended 
-                                          0.05 for normal size datasets and 0.1 
-                                          for big size datasets. Default = 0.1
- -l <filename>
- --results-proteins <filename>            Output tab delimited results of 
-                                          proteins to a file instead of stdout 
-                                          (Only valid if option -A is active)
- -L <filename>
- --decoy-results-proteins <filename>      Output tab delimited results for decoy 
-                                          proteins into a file (Only valid if 
-                                          option -A is active)
+`-a <value>`; `--fido-alpha <value>`
+
+Set Fido's probability with which a present protein emits an associated peptide. Set by grid search if  not specified.
+
+`-b <value>`; `--fido-beta <value>`
+
+Set Fido's probability of creation of a peptide from noise. Set by grid search if not specified.
+
+`-G <value>`; `--fido-gamma <value>`
+
+Set Fido's prior probability that a protein is present in the sample. Set by grid search if not specified.
+
+`-q`; `--fido-empirical-protein-q`
+
+Estimate empirical p-values and q-values using target-decoy analysis.
+
+`-P <value>`; `--fido-pattern <value>`
+
+Define the text pattern to identify decoy proteins in the database. Default = "random".
+
+`-d <value>`; `--fido-gridsearch-depth <value>`
+
+Setting the gridsearch-depth to 0 (fastest), 1 or 2 (slowest) controls how much computational time is required for the estimation of alpha, beta and gamma parameters for Fido. Default = 0.
+
+`-T <value>`; `--fido-fast-gridsearch <value>`
+
+Apply the specified threshold to PSM, peptide and protein probabilities to obtain a faster estimate of the alpha, beta and gamma parameters. Default = 0; Recommended when set = 0.2.
+
+`-C`; `--fido-no-split-large-components`
+
+Do not approximate the posterior distribution by allowing large graph components to be split into subgraphs. The splitting is done by duplicating peptides with low probabilities. Splitting continues until the number of possible configurations of each subgraph is below 2^18.
+
+`-E`; `--fido-protein-truncation-threshold`
+
+To speed up inference, proteins for which none of the associated peptides has a probability exceeding the specified threshold will be assigned probability = 0. Default = 0.01.
+
+`-H <value>`; `--fido-gridsearch-mse-threshold <value>`
+
+Q-value threshold that will be used in the computation of the MSE and ROC AUC score in the grid search. Recommended 0.05 for normal size datasets and 0.1 for big size datasets. Default = 0.1.
