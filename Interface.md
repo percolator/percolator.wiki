@@ -47,7 +47,7 @@ $ percolator -k pin.xml -J tab-delimited
 After a successful termination, tab-delimited will contain a valid Tab-delimited file that can be fed to Percolator as described above; the file will be overwritten, or created if not already existing.
 
 ## Converters
-The percolator-converters package contain a set of converters from the output format of [sequest/crux](http://noble.gs.washington.edu/proj/crux/), [x!tandem](http://www.thegpm.org/tandem/) and [ms-gf+](http://proteomics.ucsd.edu/Software/MSGFPlus.html) format to tab delimited-file format. 
+The percolator-converters package contain a set of converters from the output format of [sequest/crux](http://noble.gs.washington.edu/proj/crux/) (`sqt2pin`), [x!tandem](http://www.thegpm.org/tandem/) (`tandem2pin`) and [ms-gf+](http://proteomics.ucsd.edu/Software/MSGFPlus.html) (`msgf2pin`) format to tab delimited-file format. 
 
 It is also still possible to output XML files in PIN format by using a `-k` flag instead of the `-o` flag for the tab delimited-file format.
 
