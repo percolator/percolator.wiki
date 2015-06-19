@@ -1,4 +1,6 @@
-Here is a list of all flags used by percolator. We try to keep this list as up-to-date as possible, but run `percolator -h` for the most accurate list.
+Here is the full list of all flags used by percolator. If you want to get started fast, check out [[this page|Interface]] instead. 
+
+We try to keep this list as up-to-date as possible, but run `percolator -h` for the most accurate list.
 
 ## General options
 
