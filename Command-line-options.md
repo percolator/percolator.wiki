@@ -44,17 +44,17 @@ Skip validation of pin-xml input file against xml schema.
 
 Output tab delimited results of PSMs to a file instead of stdout.
 
-`-B <filename>`; `--decoy-results-peptides <filename>`
-
-Output tab delimited results of peptides to a file instead of stdout (will be ignored if used with -U option)
-
-`-m <filename>`; `--results-psms <filename>`
-
-Output tab delimited results for decoy peptides into a file (will be ignored if used with -U option).
-
 `-M <filename>`; `--decoy-results-psms <filename>`
 
 Output tab delimited results for decoy PSMs into a file
+
+`-m <filename>`; `--results-psms <filename>`
+
+Output tab delimited results of peptides to a file instead of stdout (will be ignored if used with `-U` option)
+
+`-B <filename>`; `--decoy-results-peptides <filename>`
+
+Output tab delimited results for decoy peptides into a file (will be ignored if used with `-U` option).
 
 `-l <filename>`; `--results-proteins <filename>`
 
@@ -110,7 +110,7 @@ Report performance on test set each iteration.
 
 Set seed of the random number generator. Default = 1
 
-## Feature options
+## SVM feature input options
 
 `-w <filename>`; `--weights <filename>`
 
