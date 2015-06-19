@@ -1,3 +1,7 @@
+Percolator can handle two types of input files: [tab-delimited](#tab-delimited-file-format) (recommended) and [XML](#pin-and-pout-file-formats). Input files can be generated from search engine outputs using our [converters](#converters).
+
+## Getting started
+
 To run Percolator on a Tab-delimited input, use the following options:  
 ~~~~~
 
