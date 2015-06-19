@@ -12,11 +12,11 @@ Set verbosity of output: 0=no processing info, 5=all. Default = 2
 
 `-U`; `--only-psms`
 
-Do not remove redundant peptides, keep all PSMS and exclude peptide level probabilities.
+Do not remove redundant peptides, keep all PSMs and exclude peptide level probabilities.
 
 `-y`; `--post-processing-qvality`
 
-Replace the target-decoy competition with the method qvality to assign q-values and PEPs. Note that this option only has an effect if the input PSMs are from separate target and decoy searches.
+Replace the target-decoy competition with the method qvality to assign q-values and PEPs. Note that this option only has an effect if the input PSMs are from separate target and decoy searches. Cannot be used when predicting protein probabilities with the `-A` flag.
 
 ## File input options
 
