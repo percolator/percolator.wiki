@@ -166,6 +166,10 @@ Estimate empirical p-values and q-values using target-decoy analysis.
 
 Define the text pattern to identify decoy proteins in the database. Default = "random".
 
+`-H <value>`; `--fido-gridsearch-mse-threshold <value>`
+
+Q-value threshold that will be used in the computation of the MSE and ROC AUC score in the grid search. Recommended 0.05 for normal size datasets and 0.1 for big size datasets. Default = 0.1.
+
 ### Fido speed-up options
 
 `-d <value>`; `--fido-gridsearch-depth <value>`
@@ -183,7 +187,3 @@ Do not approximate the posterior distribution by allowing large graph components
 `-E`; `--fido-protein-truncation-threshold`
 
 To speed up inference, proteins for which none of the associated peptides has a probability exceeding the specified threshold will be assigned probability = 0. Default = 0.01.
-
-`-H <value>`; `--fido-gridsearch-mse-threshold <value>`
-
-Q-value threshold that will be used in the computation of the MSE and ROC AUC score in the grid search. Recommended 0.05 for normal size datasets and 0.1 for big size datasets. Default = 0.1.
