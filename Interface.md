@@ -1,3 +1,18 @@
+To run Percolator on a Tab-delimited input, use the following options:  
+~~~~~
+
+$ percolator tab-delimited -X output.xml
+
+~~~~~
+where tab-delimited is a valid Tab-delimited file.
+
+To run Percolator on a XML file in PIN format, use the `-k` flag:
+~~~~~
+
+$ percolator -k pin.xml -X output.xml
+
+~~~~~
+
 ## Tab-delimited file format
 
 Percolator accepts input in a simple Tab-delimited format where each row contains a per PSM:
@@ -16,21 +31,6 @@ These lines should be preceded by one line specifying the names of the individua
 
 PSMId <tab> Label <tab> scannr <tab> feature1name <tab> ... <tab> featureNname <tab> Peptide <tab> Proteins
 DefaultDirection <tab> - <tab> - <tab> feature1weight <tab> ... <tab> featureNweight [optional]
-
-~~~~~
-
-To run Percolator on a Tab-delimited input, use the following options:  
-~~~~~
-
-$ percolator tab-delimited -X output.xml
-
-~~~~~
-where tab-delimited is a valid Tab-delimited file.
-
-To run Percolator on a XML file in PIN format, use the `-k` flag:
-~~~~~
-
-$ percolator -k pin.xml -X output.xml
 
 ~~~~~
 
