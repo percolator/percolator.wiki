@@ -142,6 +142,24 @@ Include description of correct features, i.e. features describing the difference
 
 Retention time features are calculated as in Klammer et al. instead of with Elude. Only available if -D is set.
 
+## Protein inference options
+
+`-f <value>`; `--picked-protein <fasta_file>`
+
+Use the picked protein-level FDR to infer protein probabilities, provide the fasta file as the argument to this flag.
+
+`-z <enzyme>`; `--protein-enzyme <enzyme>`
+
+Type of enzyme "no_enzyme","elastase","pepsin","proteinasek","thermolysin","trypsinp","chymotrypsin","lys-n","lys-c","arg-c","asp-n","glu-c","trypsin" default="trypsin"
+
+`-c`; `--protein-report-fragments`
+
+By default, if the peptides associated with protein A are a proper subset of the peptides associated with protein B, then protein A is eliminated and all the peptides are considered as evidence for protein B. Note that this filtering is done based on the complete set of peptides in the database, not based on the identified peptides in the search results. Alternatively, if this option is set and if all of the identified peptides associated with protein B are also associated with protein A, then Percolator will report a comma-separated list of protein IDs, where the full-length protein B is first in the list and the fragment protein A is listed second. Not available for Fido.
+
+`-g`; `--protein-report-duplicates`
+
+If multiple database proteins contain exactly the same set of peptides, then Percolator will randomly discard all but one of the proteins. If this option is set, then the IDs of these duplicated proteins will be reported as a comma-separated list. Not available for Fido.
+
 ## Fido (protein inference) options
 
 `-A`; `--protein`
