@@ -44,7 +44,11 @@ Skip validation of pin-xml input file against xml schema.
 
 `-r <filename>`; `--results-peptides <filename>`
 
-Output tab delimited results of PSMs to a file instead of stdout.
+Output tab delimited results of peptides to a file instead of stdout (will be ignored if used with `-U` option)
+
+`-B <filename>`; `--decoy-results-peptides <filename>`
+
+Output tab delimited results for decoy peptides into a file (will be ignored if used with `-U` option).
 
 `-M <filename>`; `--decoy-results-psms <filename>`
 
@@ -52,19 +56,15 @@ Output tab delimited results for decoy PSMs into a file
 
 `-m <filename>`; `--results-psms <filename>`
 
-Output tab delimited results of peptides to a file instead of stdout (will be ignored if used with `-U` option)
-
-`-B <filename>`; `--decoy-results-peptides <filename>`
-
-Output tab delimited results for decoy peptides into a file (will be ignored if used with `-U` option).
+Output tab delimited results of PSMs to a file instead of stdout.
 
 `-l <filename>`; `--results-proteins <filename>`
 
-Output tab delimited results of proteins to a file instead of stdout (Only valid if option -A is active)
+Output tab delimited results of proteins to a file instead of stdout (Only valid if option `-A` or `-f` is active)
 
 `-L <filename>`; `--decoy-results-proteins <filename>`
 
-Output tab delimited results for decoy proteins into a file (Only valid if option -A is active)
+Output tab delimited results for decoy proteins into a file (Only valid if option `-A` or `-f` is active)
 
 `-J <filename>`; `--tab-out <filename>`
 
