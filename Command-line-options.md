@@ -50,13 +50,13 @@ Output tab delimited results of peptides to a file instead of stdout (will be ig
 
 Output tab delimited results for decoy peptides into a file (will be ignored if used with `-U` option).
 
-`-M <filename>`; `--decoy-results-psms <filename>`
-
-Output tab delimited results for decoy PSMs into a file
-
 `-m <filename>`; `--results-psms <filename>`
 
 Output tab delimited results of PSMs to a file instead of stdout.
+
+`-M <filename>`; `--decoy-results-psms <filename>`
+
+Output tab delimited results for decoy PSMs into a file
 
 `-l <filename>`; `--results-proteins <filename>`
 
