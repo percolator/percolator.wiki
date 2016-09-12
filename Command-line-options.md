@@ -166,7 +166,7 @@ If multiple database proteins contain exactly the same set of peptides, then Per
 
 ## Fido (protein inference) options
 
-`-A`; `--protein`
+`-A`; `--fido-protein`
 
 Use the Fido algorithm to infer protein probabilities.
 
