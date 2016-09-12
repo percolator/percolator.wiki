@@ -80,7 +80,7 @@ Include decoys (PSMs, peptides and/or proteins) in the xml-output. Only availabl
 
 ## SVM training options
 
-`-N <value>`; `--subset-max-train`
+`-N <value>`; `--subset-max-train <value>`
 
 Only train an SVM on a subset of <value> PSMs, and use the resulting score vector to evaluate the other PSMs. Recommended when analyzing huge numbers (>1 million) of PSMs. When set to 0, all PSMs are used for training as normal. Default = 0.
 
@@ -148,7 +148,7 @@ Retention time features are calculated as in Klammer et al. instead of with Elud
 
 ## Protein inference options
 
-`-f <value>`; `--picked-protein <fasta_file>`
+`-f <fasta_file>`; `--picked-protein <fasta_file>`
 
 Use the picked protein-level FDR to infer protein probabilities. Provide the fasta file as the argument to this flag, which will be used for protein grouping based on an in-silico digest. If no fasta file is available or protein grouping is not desired, set this flag to "auto" to skip protein grouping.
 
