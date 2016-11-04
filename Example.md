@@ -1,6 +1,6 @@
-A series of scripts that execute system tests are shipped with the source code. 
+To verify that Percolator is installed correctly, we can process one of the [data sets](http://noble.gs.washington.edu/proj/percolator/) used in Percolator’s original publication available from the Noble lab web site. 
 
-The [data sets](http://noble.gs.washington.edu/proj/percolator/) used in Percolator’s original publication are all available from the Noble lab web site. To test Percolator on those, run the command sequence:
+First, install both the `percolator` and the `percolator-converters` package from the [latest release](https://github.com/percolator/percolator/releases). Then, simply run the command sequence below:
 ~~~~~~
 
   $ mkdir test; cd test
@@ -52,4 +52,8 @@ Here we have labelled a couple of interesting features in the output, referenced
 [1] Here the number of PSMs over a q-value of 0.01 are estimated by cross-validation  
 [2] The weight of XCorr is positive – indicative of a high xcorr gives a better hit – that is a good indication  
 [3] The weight of the absdM is negative – indicative that large differences between observed and calculated mass gives a worse score – that is good  
-[4] We estimate that 81.3% of the PSMs are incorrect matches  
+[4] We estimate that 81.3% of the PSMs are incorrect matches
+
+### System tests
+
+A series of scripts that execute system tests are shipped with the source code, which verify that several frequently used modes of operations have the intended behavior and performance. However, they only work if the binaries were built from source with CMake and require Python to be installed. You can then run `ctest -V` in the corresponding build directory, e.g. `<build-directory>/percolator` or `<build-directory>/converters` and a test report will be generated.
