@@ -1,6 +1,6 @@
 To verify that Percolator is installed correctly, we can process one of the [data sets](http://noble.gs.washington.edu/proj/percolator/) used in Percolator’s original publication available from the Noble lab web site. 
 
-First, install both the `percolator` and the `percolator-converters` package from the [latest release](https://github.com/percolator/percolator/releases). Then, simply run the command sequence below:
+First, install both the `percolator` and the `percolator-converters` package from the [latest release](https://github.com/percolator/percolator/releases) (or when building from source, run `cmake; make; make install` in both the percolator root directory, as well as the `src/converters` directory). Then, simply run the command sequence below:
 ~~~~~~
 
   $ mkdir test; cd test
