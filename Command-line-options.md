@@ -16,9 +16,13 @@ Set verbosity of output: 0=no processing info, 5=all. Default = 2
 
 Do not remove redundant peptides, keep all PSMs and exclude peptide level probabilities.
 
-`-y`; `--post-processing-qvality`
+`-y`; `--post-processing-mix-max`
 
-Replace the target-decoy competition with the method qvality to assign q-values and PEPs. Note that this option only has an effect if the input PSMs are from separate target and decoy searches. Cannot be used when predicting protein probabilities with the `-A` flag.
+Use the mix-max method to assign q-values and PEPs. Note that this option only has an effect if the input PSMs are from separate target and decoy searches. This is the default setting.
+
+`-Y`; `--post-processing-tdc`
+
+Replace the mix-max method by target-decoy competition for assigning q-values and PEPs. If the input PSMs are from separate target and decoy searches, Percolator's SVM scores will be used to eliminate the lower scoring target or decoy PSM(s) of each scan+expMass combination. If the input PSMs are detected to be coming from a concatenated search, this option will be turned on automatically, as this is incompatible with the mix-max method. In case this detection fails, turn this option on explicitly.
 
 ## File input options
 
@@ -152,6 +156,10 @@ Retention time features are calculated as in Klammer et al. instead of with Elud
 
 Use the picked protein-level FDR to infer protein probabilities. Provide the fasta file as the argument to this flag, which will be used for protein grouping based on an in-silico digest. If no fasta file is available or protein grouping is not desired, set this flag to "auto" to skip protein grouping.
 
+`-P <value>`; `--protein-decoy-pattern <value>`
+
+Define the text pattern to identify decoy proteins in the database. Default = "random_".
+
 `-z <enzyme>`; `--protein-enzyme <enzyme>`
 
 Type of enzyme "no_enzyme","elastase","pepsin","proteinasek","thermolysin","trypsinp","chymotrypsin","lys-n","lys-c","arg-c","asp-n","glu-c","trypsin" default="trypsin"
@@ -185,10 +193,6 @@ Set Fido's prior probability that a protein is present in the sample. Set by gri
 `-q`; `--fido-empirical-protein-q`
 
 Estimate empirical p-values and q-values using target-decoy analysis.
-
-`-P <value>`; `--fido-pattern <value>`
-
-Define the text pattern to identify decoy proteins in the database. Default = "random".
 
 `-H <value>`; `--fido-gridsearch-mse-threshold <value>`
 
