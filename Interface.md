@@ -29,11 +29,11 @@ id <tab> label <tab> scannr <tab> feature1 <tab> ... <tab> featureN <tab> peptid
 
 label is a flag set to `1` for target PSMs, and `-1` for [decoys](Decoys), and scannum should be an integer value. If Percolator is run with `--doc` option the first and second feature (fourth and fifth column) should contain the retention time and difference between observed and calculated mass/charge. 
 
-These lines should be preceded by one line specifying the names of the individual features separated by tabs, and optionally a Default scoring vector which should contain the String `DefaultDirection` in its id (first) column, e.g.
+These lines should be preceded by one line specifying a column header with the exact String `ScanNr`, followed by the names of the individual features separated by tabs, and optionally a Default scoring vector which should contain the String `DefaultDirection` in its id (first) column, e.g.
 
 ~~~~~
 
-PSMId <tab> Label <tab> scannr <tab> feature1name <tab> ... <tab> featureNname <tab> Peptide <tab> Proteins
+PSMId <tab> Label <tab> ScanNr <tab> feature1name <tab> ... <tab> featureNname <tab> Peptide <tab> Proteins
 DefaultDirection <tab> - <tab> - <tab> feature1weight <tab> ... <tab> featureNweight [optional]
 
 ~~~~~
