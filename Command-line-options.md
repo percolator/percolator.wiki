@@ -144,7 +144,7 @@ Override error check and do not fall back on default score vector in case of sus
 
 `-D`; `--doc`
 
-Include description of correct features, i.e. features describing the difference between the observed and predicted isoelectric point, retention time and precursor mass.
+Include description of correct features, i.e. features describing the difference between the observed and predicted isoelectric point, retention time and precursor mass. See [[this page|Retention-time-and-calibration]] for a more detailed description
 
 `-K`; `--klammer`
 
