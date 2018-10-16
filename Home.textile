@@ -5,7 +5,7 @@ Percolator uses a semi-supervised machine learning to discriminate correct from 
 How to:
 "download and install percolator":Download-and-Install
 "run a test example":Example
-"cite percolator":Publications
+"cite percolator":How-to-cite-Percolator
 
 
 Here you can read about Percolator’s:
