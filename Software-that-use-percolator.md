@@ -1,4 +1,5 @@
 Percolator is incorporated as a part of several other software packages. Here is a list of the ones we are aware of:
+1. [CRUX](http://crux.ms/)  ([Paper](https://doi.org/10.1021/pr800127y))
 1. Sanger Centre's [MascotPercolator](https://www.sanger.ac.uk/science/tools/mascotpercolator) ([Paper](http://dx.doi.org/10.1021/pr800982s))
 1. Matrix Science's [Mascot Server](http://www.matrixscience.com/help/percolator_help.html)
 2. Thermo Fisher's [Proteome Discoverer](https://www.thermofisher.com/se/en/home/industrial/mass-spectrometry/liquid-chromatography-mass-spectrometry-lc-ms/lc-ms-software/multi-omics-data-analysis/proteome-discoverer-software.html)
