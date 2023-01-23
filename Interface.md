@@ -51,6 +51,8 @@ The percolator-converters package contain a set of converters from the output fo
 
 It is also still possible to output XML files in PIN format by using a `-k` flag instead of the `-o` flag for the tab delimited-file format.
 
+The converters create an identifier for each PSM of the form `<file_identifier>_<scan_number>_<charge>_<rank>`, e.g. `my_interesting_raw_file_24326_2_1`.
+
 ## PIN and POUT file formats
 
 Since version 1.15, Percolator has had its own XML input format, whose structure is defined by the schema [percolator_in.xml](https://github.com/percolator/percolator/blob/master/src/xml/percolator_in.xsd).
