@@ -27,9 +27,13 @@ id <tab> label <tab> scannr <tab> feature1 <tab> ... <tab> featureN <tab> peptid
 
 ~~~~~
 
-`label` is a flag set to `1` for target PSMs, and `-1` for [decoys](Decoys), and `scannum` is an integer value. If Percolator is run with the `--doc` option, then the first and second features (fourth and fifth columns) should contain the retention time and difference between observed and calculated mass/charge. 
+`label` is a flag set to `1` for target PSMs, and `-1` for [decoys](Decoys), and `scannum` is an integer value.
 
-These lines should be preceded by one line specifying a column header with the exact String `ScanNr`, followed by the names of the individual features separated by tabs. An optional second line specifying the default scoring vector should contain the String `DefaultDirection` in its first column, e.g.
+These lines should be preceded by one line specifying a column header with the exact String `ScanNr`, followed by the names of the individual features separated by tabs. 
+
+Optionally, the spectrum filename can be specified in a column directly after the `ScanNr` columns with the header `filename` or `spectrafile`, which will be propagated to the result file(s).
+
+An optional second line specifying the default scoring vector should contain the String `DefaultDirection` in its first column, e.g.
 
 ~~~~~
 
