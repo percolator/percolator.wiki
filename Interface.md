@@ -53,6 +53,15 @@ After successful termination, `pin.tsv` will contain a tab-delimited file that c
 ## Converters
 The percolator-converters package contain a set of converters from the output format of [sequest/crux](http://noble.gs.washington.edu/proj/crux/) (`sqt2pin`), [x!tandem](http://www.thegpm.org/tandem/) (`tandem2pin`) and [ms-gf+](http://proteomics.ucsd.edu/Software/MSGFPlus.html) (`msgf2pin`) format to tab delimited-file format. 
 
+```
+Usage:
+   sqt2pin [options] -o output.tsv target.sqt decoy.sqt 
+```
+
+Where output.tsv is where the percolator input file will be written (ensure to have read and write access on the file). target.sqt is the target sqt-file, and decoy.sqt is the decoy sqt-file. Small data sets may be merged by replace the sqt-files with meta files. Meta files are text files containing the paths of sqt-files, one path per line. For successful result, the different runs should be generated under similar condition.
+
+The same applies to `msgf2pin` and `tandem2pin`, with mzid-files or X!tandem-files instead of sqt-files respectively.
+
 It is also still possible to output XML files in PIN format by using a `-k` flag instead of the `-o` flag for the tab delimited-file format.
 
 The converters create an identifier for each PSM of the form `<file_identifier>_<scan_number>_<charge>_<rank>`, e.g. `my_interesting_raw_file_24326_2_1`.
