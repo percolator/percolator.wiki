@@ -24,6 +24,10 @@ Use the mix-max method to assign q-values and PEPs. Note that this option only h
 
 Replace the mix-max method by target-decoy competition for assigning q-values and PEPs. If the input PSMs are from separate target and decoy searches, Percolator's SVM scores will be used to eliminate the lower scoring target or decoy PSM(s) of each scan+expMass combination. If the input PSMs are detected to be coming from a concatenated search, this option will be turned on automatically, as this is incompatible with the mix-max method. In case this detection fails, turn this option on explicitly.
 
+`-I <value>`; `--search-input <value>`
+
+Specify the type of target-decoy search: "auto" (Percolator attempts to detect the search type automatically), "concatenated" (single search on concatenated target-decoy protein db) or "separate" (two searches, one against target and one against decoy protein db). Default = "auto".
+
 ## File input options
 
 N.B.: For the tab-delimited input file (pin-tab) no flag needs to be specified, i.e. `percolator pin.tab`.
