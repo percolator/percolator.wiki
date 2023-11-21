@@ -1,7 +1,7 @@
-# Getting started
-### [Home](https://github.com/percolator/percolator/wiki)
-### [Download and Install](https://github.com/percolator/percolator/wiki/Download-and-Install)
-### [Example](https://github.com/percolator/percolator/wiki/Example)
+**Getting started**<br />
+[Home](https://github.com/percolator/percolator/wiki)<br />
+[Download and Install](https://github.com/percolator/percolator/wiki/Download-and-Install)<br />
+[Example](https://github.com/percolator/percolator/wiki/Example)
 
 **User guide**<br />
 [Command line options](https://github.com/percolator/percolator/wiki/Command-line-options)<br />
