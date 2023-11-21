@@ -12,7 +12,7 @@ To use the picked protein FDR functionality, a fasta file needs to be specified 
 
 The database searches should be carried out on a target and decoy protein database. For each target protein, a corresponding decoy protein with the reversed sequence should exist with the naming convention `<decoy_prefix>proteinA`, e.g. `decoy_proteinA`.
 
-For advanced options, see [command line protein inference options](Command line options#protein-inference-options). As a guide, the most relevant options are listed below:
+For advanced options, see [command line protein inference options](Command-line-options#protein-inference-options). As a guide, the most relevant options are listed below:
 
 ```
 percolator pin.tab -f protein_db.fasta [-P decoy_] [-c] [-g] [-l target_protein_result.tsv] [-L decoy_protein_result.tsv]
