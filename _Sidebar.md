@@ -11,6 +11,7 @@
 [Decoys](https://github.com/percolator/percolator/wiki/Decoys)<br />
 [Post translational Modifications (PTMs)](https://github.com/percolator/percolator/wiki/Post-translational-Modifications-(PTMs))<br />
 [Protein inference](https://github.com/percolator/percolator/wiki/Protein-inference)
+[PSM deduplication](https://github.com/percolator/percolator/wiki/PSM-deduplication)
 
 **Additional info**<br />
 [Licenses](https://github.com/percolator/percolator/wiki/Licenses)<br />
