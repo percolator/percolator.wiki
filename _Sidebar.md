@@ -10,7 +10,7 @@
 **Advanced topics**<br />
 [Decoys](https://github.com/percolator/percolator/wiki/Decoys)<br />
 [Post translational Modifications (PTMs)](https://github.com/percolator/percolator/wiki/Post-translational-Modifications-(PTMs))<br />
-[Protein inference](https://github.com/percolator/percolator/wiki/Protein-inference)
+[Protein inference](https://github.com/percolator/percolator/wiki/Protein-inference)<br />
 [PSM deduplication](https://github.com/percolator/percolator/wiki/PSM-deduplication)
 
 **Additional info**<br />
