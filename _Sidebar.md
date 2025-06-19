@@ -5,7 +5,8 @@
 
 **User guide**<br />
 [Command line options](https://github.com/percolator/percolator/wiki/Command-line-options)<br />
-[Interface](https://github.com/percolator/percolator/wiki/Interface)
+[Interface](https://github.com/percolator/percolator/wiki/Interface)<br />
+[Container](/Running-Percolator-in-a-Container)
 
 **Advanced topics**<br />
 [Decoys](https://github.com/percolator/percolator/wiki/Decoys)<br />
