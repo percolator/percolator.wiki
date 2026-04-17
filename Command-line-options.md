@@ -146,14 +146,6 @@ Use unit normalization [0-1] on features instead of standard deviation normaliza
 
 Override error check and do not fall back on default score vector in case of suspect score vector from SVM.
 
-`-D`; `--doc`
-
-Include description of correct features, i.e. features describing the difference between the observed and predicted isoelectric point, retention time and precursor mass. See [[this page|Retention-time-and-calibration]] for a more detailed description
-
-`-K`; `--klammer`
-
-Retention time features are calculated as in Klammer et al. instead of with Elude. Only available if -D is set.
-
 ## Protein inference options
 
 `-f <fasta_file>`; `--picked-protein <fasta_file>`
@@ -175,47 +167,3 @@ By default, if the peptides associated with protein A are a proper subset of the
 `-g`; `--protein-report-duplicates`
 
 If multiple database proteins contain exactly the same set of peptides, then Percolator will randomly discard all but one of the proteins. If this option is set, then the IDs of these duplicated proteins will be reported as a comma-separated list. Not available for Fido.
-
-## Fido (protein inference) options
-
-`-A`; `--fido-protein`
-
-Use the Fido algorithm to infer protein probabilities.
-
-`-a <value>`; `--fido-alpha <value>`
-
-Set Fido's probability with which a present protein emits an associated peptide. Set by grid search if  not specified.
-
-`-b <value>`; `--fido-beta <value>`
-
-Set Fido's probability of creation of a peptide from noise. Set by grid search if not specified.
-
-`-G <value>`; `--fido-gamma <value>`
-
-Set Fido's prior probability that a protein is present in the sample. Set by grid search if not specified.
-
-`-q`; `--fido-empirical-protein-q`
-
-Estimate empirical p-values and q-values using target-decoy analysis.
-
-`-H <value>`; `--fido-gridsearch-mse-threshold <value>`
-
-Q-value threshold that will be used in the computation of the MSE and ROC AUC score in the grid search. Recommended 0.05 for normal size datasets and 0.1 for big size datasets. Default = 0.1.
-
-### Fido speed-up options
-
-`-d <value>`; `--fido-gridsearch-depth <value>`
-
-Setting the gridsearch-depth to 0 (fastest), 1 or 2 (slowest) controls how much computational time is required for the estimation of alpha, beta and gamma parameters for Fido. Default = 0.
-
-`-T <value>`; `--fido-fast-gridsearch <value>`
-
-Apply the specified threshold to PSM, peptide and protein probabilities to obtain a faster estimate of the alpha, beta and gamma parameters. Default = 0; Recommended when set = 0.2.
-
-`-C`; `--fido-no-split-large-components`
-
-Do not approximate the posterior distribution by allowing large graph components to be split into subgraphs. The splitting is done by duplicating peptides with low probabilities. Splitting continues until the number of possible configurations of each subgraph is below 2^18.
-
-`-E`; `--fido-protein-truncation-threshold`
-
-To speed up inference, proteins for which none of the associated peptides has a probability exceeding the specified threshold will be assigned probability = 0. Default = 0.01.
